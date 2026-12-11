@@ -1,4 +1,4 @@
-REGLAS DE USABILIDAD:
+--------------------- REGLAS DE USABILIDAD:-----------------------------------
 
 1.Jerarquía visual clara: Organiza la pantalla con encabezados diferenciados, navegación visible entre secciones y contenedores con espaciado uniforme, en lugar de apilar bloques sin separación ni prioridad visual.
 
